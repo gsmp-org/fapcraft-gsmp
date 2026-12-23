@@ -17,6 +17,10 @@
   <a href="#license">License</a>
 </p>
 
+**Official website: [fapcraft.g-smp.eu](https://fapcraft.g-smp.eu/)**. Download the port only there or
+from this repository's [releases page](https://github.com/gsmp-org/fapcraft-gsmp/releases). Many other
+"Jenny Mod" downloads are malware.
+
 **Warning: this is an 18+ project (adults only).**
 
 > [!NOTE]
